@@ -6,12 +6,8 @@ public static void main (String [] args){
 
 Scanner sc = new Scanner (System.in);
 
-//stem.out.print("Enter number: ");
-
-//t userInput = sc.nextInt();
-
 int [] number = new int [1000];
-// (userInput != 22){ 
+
 int counter = 0;
 for(int count = 0; count < count+1; count++) {
 

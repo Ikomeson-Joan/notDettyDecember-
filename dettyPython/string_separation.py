@@ -8,7 +8,6 @@ def Sentence(words):
 	while index < len(words):
 		if words[index] == chr(32):   
 
-#040 in Java = 32 = space
 			count += 1
 		index += 1
 
